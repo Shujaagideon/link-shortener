@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build && npx convex deploy --cmd \"cd example && npx vite build\" --cmd-url-env-var-name VITE_CONVEX_URL",
+  "outputDirectory": "example/dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
