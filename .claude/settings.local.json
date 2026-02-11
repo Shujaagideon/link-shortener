@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(bun install:*)",
+      "Bash(del \"D:\\\\SHUJAA PERSONAL PROJECTS\\\\competitions\\\\link-shortener\\\\example\\\\src\\\\App.css\")",
+      "Bash(bunx vite build:*)",
+      "Bash(bunx tsc:*)",
+      "Bash(node -e:*)",
+      "Bash(bunx @convex-dev/auth:*)",
+      "Bash(bunx convex env list:*)",
+      "Bash(bunx convex env set:*)",
+      "Bash(bunx convex dev:*)",
+      "Bash(npx kill-port:*)",
+      "Bash(taskkill:*)",
+      "Bash(lsof:*)",
+      "Bash(bun run:*)",
+      "WebSearch",
+      "WebFetch(domain:labs.convex.dev)"
+    ]
+  }
+}
